@@ -319,6 +319,23 @@ main {
   color: var(--sub);
 }
 
+.item__note {
+  display: block;
+  margin-top: .28rem;
+  font-size: .68rem;
+  font-weight: 600;
+  color: var(--verde-deep);
+  letter-spacing: .01em;
+}
+
+.item__note .en {
+  font-style: italic;
+  font-weight: 400;
+  opacity: .75;
+}
+
+.item--soon .item__note { color: var(--muted); }
+
 .item__go {
   flex: none;
   display: inline-flex;
@@ -492,6 +509,22 @@ footer .ig svg { width: 15px; height: 15px; stroke: currentColor; }
 .menu-cat__sub .en {
   display: block;
   font-style: italic;
+  opacity: .8;
+}
+
+.menu-cat__note {
+  margin: .45rem 0 0;
+  font-size: .74rem;
+  font-weight: 500;
+  color: var(--sage);
+  letter-spacing: .01em;
+}
+
+.menu-cat__note .en {
+  display: block;
+  margin-top: .1rem;
+  font-style: italic;
+  font-weight: 400;
   opacity: .8;
 }
 
@@ -698,6 +731,7 @@ footer .ig svg { width: 15px; height: 15px; stroke: currentColor; }
         <span class="item__text">
           <span class="item__title">Desayunos</span>
           <span class="item__sub">Tostas, bagels, bowls y más · ES / EN</span>
+          <span class="item__note">Brunch hasta las 14:00 h. <span class="en">Brunch until 2:00 PM.</span></span>
         </span>
         <span class="item__go">
           Ver carta
